@@ -1,0 +1,1 @@
+12/17/2026 This is a practice project aimed at testing my skills in creating a webpage using HTML. It should also help me practice using Git and Github. I will be creating a simple website with links to a few different recipes.
